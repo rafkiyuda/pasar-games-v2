@@ -2,59 +2,59 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pasar Games by CBN · Prototipe v2</title>
-  <meta name="description" content="Prototipe Pasar Games v2: top up game dengan Akun CBN, checkout satu halaman, Mabar VIP, dan Cybro Poin Rumah." />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Beranda - Pasar Games</title>
+  <meta name="description" content="Prototipe Pasar Games v2 dengan Akun CBN, Mabar VIP, dan Cybro Poin Rumah." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="icon" href="assets/icons/game.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Silkscreen:wght@700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="https://pasargames.id/live/wp-content/uploads/2018/05/PG_LOGO_75.png" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <div class="proto-bar">Prototipe DIG IN 2026 · data dan pembayaran hanya simulasi</div>
-
   <header class="topbar">
-    <div class="wrap topbar-in">
-      <a href="#/" class="brand" aria-label="Pasar Games beranda">
-        <span class="brand-mark">PG</span>
-        <span class="brand-text">Pasar Games<small>by CBN</small></span>
-      </a>
+    <div class="topbar-in">
+      <a href="#/" class="logo" aria-label="Pasar Games"><img id="logoImg" alt="Pasar Games" /></a>
       <nav class="nav" id="nav">
-        <a href="#/" data-nav="home">Beranda</a>
-        <a href="#/semua" data-nav="semua">Semua Game</a>
-        <a href="#/mabar" data-nav="mabar">Mabar VIP</a>
-        <a href="#/riwayat" data-nav="riwayat">Pesanan</a>
+        <a href="#/kategori/topup" data-nav="topup">Top Up</a>
+        <a href="#/kategori/voucher" data-nav="voucher">Voucher</a>
+        <a href="#/kategori/security" data-nav="security">Security</a>
+        <a href="#/mabar" data-nav="mabar">Mabar VIP<sup>BARU</sup></a>
+        <a href="#/promo" data-nav="promo">Promo</a>
+        <a href="#/berita" data-nav="berita">Berita</a>
       </nav>
       <div class="top-actions" id="topActions"></div>
+      <button class="icon-btn" id="searchBtn" aria-label="Cari"><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="10.5" cy="10.5" r="7" fill="none" stroke="#fff" stroke-width="3"/><path d="M16 16l5 5" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></button>
+      <button class="icon-btn burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
+    <div class="search-drop" id="searchDrop" hidden><input id="q" placeholder="Cari game atau voucher…" /><div id="qRes"></div></div>
   </header>
 
   <div id="childBanner" class="child-banner" hidden></div>
-
-  <main id="app" class="wrap"></main>
+  <main id="app"></main>
 
   <footer class="footer">
-    <div class="wrap footer-in">
+    <div class="footer-in">
       <div>
-        <div class="brand"><span class="brand-mark">PG</span><span class="brand-text">Pasar Games<small>by CBN</small></span></div>
-        <p class="muted">Toko top up dan voucher game dalam ekosistem CBN. Prototipe untuk kompetisi DIG IN HIMSISFO 2026: PRISM.</p>
+        <img class="footer-logo" id="footLogo" alt="Pasar Games" />
+        <p><b>PasarGames.id</b> adalah destinasi terpercaya untuk kebutuhan Top Up dan pembelian Voucher Game dengan harga kompetitif di Indonesia. Dengan kemudahan dan keamanan sebagai prioritas utama, PasarGames menyediakan layanan Top Up untuk puluhan game online ternama di seluruh dunia. Pelanggan CBN cukup masuk sekali dengan Akun CBN untuk harga member dan benefit seluruh rumah.</p>
       </div>
       <div>
         <h4>Informasi</h4>
-        <a href="#/">Tentang Kami</a><a href="#/">Syarat &amp; Ketentuan</a><a href="#/">Kebijakan Privasi</a><a href="#/">FAQ</a>
+        <a href="#/">Tentang Kami</a><a href="#/">Syarat &amp; Ketentuan</a><a href="#/">F A Q</a><a href="#/">Kebijakan Privasi</a><a href="#/">Hubungi Kami</a>
       </div>
       <div>
-        <h4>Ekosistem CBN</h4>
-        <a href="#/akun">Akun CBN</a><a href="#/mabar">Mabar VIP</a><a href="#/akun/poin">Cybro Poin Rumah</a>
+        <h4>Akun CBN</h4>
+        <a href="#/akun">Benefit Rumah</a><a href="#/akun/keluarga">Grup Keluarga</a><a href="#/akun/poin">Cybro Poin Rumah</a><a href="#/mabar">Mabar VIP</a>
       </div>
     </div>
-    <div class="wrap copy">© 2026 Pasar Games by CBN · Prototipe, bukan layanan resmi</div>
+    <div class="footer-copy"><span>PasarGames.ID © 2026. All Rights Reserved. · Prototipe DIG IN 2026, transaksi hanya simulasi</span></div>
   </footer>
 
-  <button class="chat-fab" id="chatFab" aria-label="Buka bantuan"><img src="assets/icons/robot.png" alt="" /></button>
+  <button class="fab fab-top" id="toTop" aria-label="Ke atas"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 15l7-7 7 7" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button class="fab fab-chat" id="chatFab" aria-label="Bantuan"><img src="assets/icons/robot.png" alt="" /></button>
   <section class="chat" id="chat" hidden aria-label="Asisten Pasar Games">
-    <header><img src="assets/icons/robot.png" alt="" /><div><b>Asisten Pasar Games</b><small>Biasanya membalas dalam hitungan detik</small></div><button id="chatClose" aria-label="Tutup">✕</button></header>
+    <header><img src="assets/icons/robot.png" alt="" /><div><b>Asisten Pasar Games</b><small>Balasan dalam hitungan detik</small></div><button id="chatClose" aria-label="Tutup">✕</button></header>
     <div class="chat-body" id="chatBody"></div>
     <div class="chat-quick" id="chatQuick"></div>
   </section>
