@@ -1,6 +1,6 @@
 # Pasar Games v2 · Prototipe Akun CBN
 
-Prototipe web untuk DIG IN HIMSISFO 2026: PRISM, tim OneShot. Situs ini mereplikasi alur Pasar Games lalu menambahkan perbaikan dan fitur dari solusi kami. Semua data, harga, dan pembayaran di sini hanya simulasi.
+Prototipe web untuk DIG IN HIMSISFO 2026: PRISM, tim OneShot. Tampilan mengikuti pasargames.id (header hitam, aksen kuning, checkout bernomor 1 → 2 → $), lalu ditambah perbaikan dan fitur dari solusi kami. Gambar game dan banner dimuat langsung dari pasargames.id. Semua data, harga, dan pembayaran di sini hanya simulasi.
 
 **Demo:** https://rafkiyuda.github.io/pasar-games-v2/
 
@@ -9,7 +9,7 @@ Prototipe web untuk DIG IN HIMSISFO 2026: PRISM, tim OneShot. Situs ini mereplik
 | Halaman | Isi |
 |---|---|
 | Beranda | Banner harga member CBN, Mabar VIP, dan DramaHits; daftar game populer, top up, voucher, keamanan digital, streamer yang sedang live, dan berita |
-| Checkout `#/game/mlbb` | Checkout satu halaman: cek nickname sebelum bayar, ID tersimpan, paket dengan harga coret, Hemat %, dan Poin Prioritas Mabar, Bundle Mabar dengan tiket, pembayaran, potongan Cybro Poin, ringkasan sticky |
+| Checkout `#/produk/mlbb` | Checkout satu halaman: cek nickname sebelum bayar, ID tersimpan, paket dengan harga coret, Hemat %, dan Poin Prioritas Mabar, Bundle Mabar dengan tiket, pembayaran, potongan Cybro Poin, ringkasan sticky |
 | Status `#/status/:id` | Lacak pesanan langkah demi langkah, garansi pasti masuk, Beli lagi |
 | Masuk `#/masuk` | Akun CBN: nomor pelanggan atau HP + OTP (demo: `123456`) |
 | Akun `#/akun` | Benefit aktif, Grup Keluarga (undang lewat WhatsApp, profil anak), Notifikasi Orang Tua, Cybro Poin Rumah |

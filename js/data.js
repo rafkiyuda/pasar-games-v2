@@ -72,5 +72,5 @@ window.PG = (() => {
     { id: "s5", name: "ShowmatchCBN", hero: "Tim esports mitra CBN", viewers: 5200, price: 15000, live: false, slots: 4, rating: 5.0, next: "Sabtu 20.00" },
   ];
 
-  return { U, games, bundles, pays, streamers, news, security, banners, logo: U + "2023/09/PG_Logo_transp_125x40.png" };
+  return { U, games, bundles, pays, streamers, news, security, banners, logo: "assets/logo-pg-white.png" };
 })();

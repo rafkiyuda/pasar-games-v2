@@ -47,7 +47,7 @@
   /* ---------- Header ---------- */
   function renderTop() {
     const ta = $("#topActions");
-    if (!isCbn()) ta.innerHTML = `<a class="btn-y sm" href="#/masuk">${ic("key", "ic-s")}<span class="hide-xs">Masuk </span>Akun CBN</a>`;
+    if (!isCbn()) ta.innerHTML = `<a class="btn-y sm" href="#/masuk">${ic("key", "ic-s")}<span class="hide-xs">Masuk&nbsp;</span>Akun CBN</a>`;
     else {
       const p = who();
       ta.innerHTML = `<a class="pts" href="#/akun/poin">${ic("coin", "ic-s")}${S.points.toLocaleString("id-ID")}</a>
@@ -101,7 +101,7 @@
       <section class="container sec">${heading("SECURITY")}<div class="grid">${security.map(secCard).join("")}</div>${pill("#/kategori/security", "Semua Security")}</section>
 
       <section class="container sec">${heading("TOP UP GAME")}
-        <div class="grid">${games.filter((g) => g.cat === "topup" && !g.popular).map(card).join("")}</div>${pill("#/kategori/topup", "Semua Top Up Game")}</section>
+        <div class="grid">${["valo", "pubgm", "tft", "sd", "rev", "rox"].map((id) => games.find((g) => g.id === id)).map(card).join("")}</div>${pill("#/kategori/topup", "Semua Top Up Game")}</section>
 
       <section class="container sec">${heading("VOUCHER")}
         <div class="grid">${games.filter((g) => g.cat === "voucher").map(card).join("")}</div>${pill("#/kategori/voucher", "Semua Voucher")}</section>
