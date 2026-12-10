@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"/><title>Digdaya Marketing Dashboard · Prototipe</title><meta name="viewport" content="width=1280"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:100%;min-width:1280px;min-height:100vh;font-family:Inter,"DejaVu Sans",sans-serif;background:#f3f5f9;color:#14213d;display:grid;grid-template-columns:240px 1fr}
+.side{background:#0b1f4d;color:#c9d4ec;padding:28px 18px}
+.side img{height:32px;background:#fff;border-radius:8px;padding:5px 8px;margin-bottom:26px}
+.side a{display:flex;gap:10px;align-items:center;padding:11px 14px;border-radius:10px;font-size:15px;margin-bottom:6px}
+.side a.on{background:#1f3a7a;color:#fff;font-weight:600}
+.side i{width:8px;height:8px;border-radius:50%;background:#ff8a1f;display:inline-block}
+.side small{display:block;margin-top:24px;font-size:12px;opacity:.6;line-height:1.5}
+.main{min-width:0;padding:32px 40px;display:flex;flex-direction:column;gap:24px}
+.top{display:flex;align-items:center;gap:12px}
+.top h1{font-size:28px}
+.top .f{margin-left:auto;display:flex;gap:8px}
+.top .f span{background:#fff;border:1px solid #dfe4ee;border-radius:10px;padding:9px 14px;font-size:14.5px}
+.top .f span b{color:#0b1f4d}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.k{background:#fff;border-radius:14px;padding:20px 22px;box-shadow:0 1px 3px #14213d14}
+.k small{color:#6b7690;font-size:13px}.k b{display:block;font-size:30px;margin:4px 0 2px}
+.k em{font-style:normal;font-size:12.5px;font-weight:600}.up{color:#12a150}.dn{color:#e5484d}.t{color:#6b7690;font-weight:400!important}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;flex:1;min-height:0}
+.card{background:#fff;border-radius:14px;padding:24px;box-shadow:0 1px 3px #14213d14;display:flex;flex-direction:column}
+.card h3{font-size:18px;margin-bottom:4px}.card .sub{color:#6b7690;font-size:13.5px;margin-bottom:18px}
+.fun{display:grid;gap:10px}
+.fl{display:grid;grid-template-columns:80px 1fr 80px;align-items:center;gap:12px;font-size:14.5px}
+.fl .bar{height:24px;white-space:nowrap;border-radius:6px;display:flex;align-items:center;padding-left:10px;color:#fff;font-weight:600;font-size:12.5px}
+.fl .tg{font-size:13px;color:#6b7690;text-align:right}.fl .tg b{color:#12a150}
+.camp{font-size:14.5px;font-weight:700;color:#0b1f4d;margin:10px 0 10px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{text-align:left;color:#6b7690;font-weight:600;font-size:13px;padding:10px 6px;border-bottom:1px solid #e6eaf2}
+td{white-space:nowrap;padding:13px 6px;border-bottom:1px solid #f0f2f7}
+td.n{text-align:right;font-variant-numeric:tabular-nums}th.n{text-align:right}
+.pill{font-size:11.5px;font-weight:700;border-radius:20px;padding:3px 9px;white-space:nowrap}
+.g{background:#e7f7ee;color:#12a150}.r{background:#fdecee;color:#d92d3a}.o{background:#fff1e0;color:#c25e00}
+tr.bad td{background:#fff7f7}
+.alert{margin-top:auto;display:flex;gap:10px;align-items:center;background:#fff1e0;border:1px solid #ffd2a0;border-radius:12px;padding:14px 16px;font-size:14.5px}
+.alert b{color:#c25e00}
+.chart{display:flex;align-items:flex-end;gap:10px;height:120px;margin-top:6px;padding:0 4px;border-bottom:1px solid #e6eaf2}
+.chart div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:2px}
+.chart span{display:block;border-radius:4px 4px 0 0}
+.lg{display:flex;gap:14px;font-size:12px;color:#6b7690;margin-top:8px}.lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.wk{display:flex;gap:10px;font-size:11px;color:#6b7690;padding:4px 4px 0}.wk span{flex:1;text-align:center}
+.note{font-size:12px;color:#9aa3b5}
+.fl .tr{display:flex!important;align-items:center;gap:10px;white-space:nowrap;font-weight:600;font-size:14px;color:#14213d}
+.fl .tr .bar{display:block;height:22px;border-radius:5px;flex:none;padding:0}
+.card{min-width:0}
+td,th{padding-left:8px!important;padding-right:8px!important}
+td:first-child{white-space:normal}
+.pill{font-size:12px;padding:3px 10px}
+td:first-child{white-space:nowrap!important}.fun{gap:14px}.camp{margin:18px 0 8px!important}table{font-size:14px!important}td,th{padding-left:5px!important;padding-right:5px!important}.pill{font-size:11.5px!important;padding:3px 8px!important}</style></head><body>
+<aside class="side"><img src="dig.png" alt="Digdaya"/>
+<a class="on"><i></i>Ringkasan Eksekutif</a><a>CAC &amp; Payback</a><a>Funnel 5A</a><a>Performa Partner</a><a>Kohort Retensi</a><a>Rumah CBN</a><a>Perencana Anggaran</a><a>Kontrol Privasi</a>
+<small>Diperbarui ≤24 jam</small></aside>
+<main class="main">
+<div class="top"><h1>Ringkasan Eksekutif</h1><div class="f"><span>Periode: <b>Bulan ke-3 (Mar 2027)</b></span><span>Produk: <b>Semua</b></span></div></div>
+<div class="kpi">
+<div class="k"><small>Pengguna baru</small><b>12.480</b><em class="up">▲ 38% vs bln lalu</em></div>
+<div class="k"><small>GMV Pasar Games</small><b>Rp412 jt</b><em class="up">▲ 21% vs bln lalu</em></div>
+<div class="k"><small>Transaksi bersumber</small><b>92%</b><em class="t">target ≥90%</em></div>
+<div class="k"><small>Payback ekosistem</small><b>21 bln</b><em class="t">target ≤24 bln</em></div>
+</div>
+<div class="row">
+<div class="card"><h3>Funnel 5A per campaign</h3><div class="sub">Angka bulan berjalan dibanding target</div>
+<div class="camp">#NontonSampeTamat · DramaHits</div>
+<div class="fun">
+<div class="fl"><span>Aware</span><div class="tr"><span class="bar" style="width:55%;background:#0b1f4d"></span>1,08 jt tayangan</div><span class="tg">≥1 jt <b>✓</b></span></div>
+<div class="fl"><span>Appeal</span><div class="tr"><span class="bar" style="width:43%;background:#1f3a7a"></span>3,4% klik</div><span class="tg">≥3% <b>✓</b></span></div>
+<div class="fl"><span>Ask</span><div class="tr"><span class="bar" style="width:33%;background:#2f5bb0"></span>31.200 kunjungan</div><span class="tg">≥30 rb <b>✓</b></span></div>
+<div class="fl"><span>Act</span><div class="tr"><span class="bar" style="width:24%;background:#ff8a1f"></span>10.200 unduhan</div><span class="tg">≥10 rb <b>✓</b></span></div>
+<div class="fl"><span>Advocate</span><div class="tr"><span class="bar" style="width:20%;background:#f56a1f"></span>540 grup</div><span class="tg">≥500 <b>✓</b></span></div>
+</div>
+<div class="camp" style="margin-top:12px">Mabar Bareng Suhu · Pasar Games</div>
+<div class="fun">
+<div class="fl"><span>Aware</span><div class="tr"><span class="bar" style="width:55%;background:#0b1f4d"></span>182 rb penonton-sesi</div><span class="tg">≥180 rb <b>✓</b></span></div>
+<div class="fl"><span>Appeal</span><div class="tr"><span class="bar" style="width:40%;background:#1f3a7a"></span>5,2% klik kode</div><span class="tg">≥5% <b>✓</b></span></div>
+<div class="fl"><span>Ask</span><div class="tr"><span class="bar" style="width:30%;background:#2f5bb0"></span>9.600 kunjungan</div><span class="tg">≥9 rb <b>✓</b></span></div>
+<div class="fl"><span>Act</span><div class="tr"><span class="bar" style="width:22%;background:#ff8a1f"></span>1.530 slot</div><span class="tg">1.500 <b>✓</b></span></div>
+<div class="fl"><span>Advocate</span><div class="tr"><span class="bar" style="width:34%;background:#f56a1f"></span>31% booking ulang</div><span class="tg">≥30% <b>✓</b></span></div>
+</div></div>
+<div class="card"><h3>CAC &amp; payback per kanal</h3><div class="sub">Dari klik sampai transaksi lewat 1 Customer ID</div>
+<table><tr><th>Kanal</th><th class="n">Biaya</th><th class="n">Transaksi</th><th class="n">CAC</th><th class="n">Payback</th><th></th></tr>
+<tr><td>Kanal CBN</td><td class="n">Rp4,0 jt</td><td class="n">2.890</td><td class="n">Rp1.400</td><td class="n">4 bln</td><td><span class="pill g">Terbaik</span></td></tr>
+<tr><td>Kreator recap (5)</td><td class="n">Rp10,0 jt</td><td class="n">2.900</td><td class="n">Rp3.400</td><td class="n">9 bln</td><td><span class="pill g">Sehat</span></td></tr>
+<tr><td>Skuad Suhu (15)</td><td class="n">Rp8,0 jt</td><td class="n">1.530</td><td class="n">Rp5.200</td><td class="n">11 bln</td><td><span class="pill g">Sehat</span></td></tr>
+<tr><td>TikTok Ads</td><td class="n">Rp18,0 jt</td><td class="n">3.100</td><td class="n">Rp5.800</td><td class="n">14 bln</td><td><span class="pill g">Sehat</span></td></tr>
+<tr><td>Google Ads</td><td class="n">Rp12,0 jt</td><td class="n">1.450</td><td class="n">Rp8.300</td><td class="n">19 bln</td><td><span class="pill o">Pantau</span></td></tr>
+<tr class="bad"><td>Meta Ads</td><td class="n">Rp9,5 jt</td><td class="n">610</td><td class="n">Rp15.600</td><td class="n">31 bln</td><td><span class="pill r">Terburuk</span></td></tr>
+</table>
+<div class="alert">⚠️<span><b>Aturan realokasi 20%:</b> pindahkan Rp1,9 jt dari Meta Ads ke Kanal CBN akhir bulan ini.</span></div>
+</div></div>
+<div class="note">Contoh tampilan prototipe. Angka mengikuti target proposal, bukan data riil.</div>
+</main></body></html>
