@@ -2,66 +2,56 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
-  <title>Beranda - Pasar Games</title>
-  <meta name="description" content="Prototipe Pasar Games v2 dengan Akun CBN, Mabar VIP, dan Cybro Poin Rumah." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PasarGames · Top up game lebih cepat</title>
+  <meta name="description" content="Prototipe Pasar Games v2 dengan Akun CBN, checkout satu halaman, dan Cybro Poin." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Silkscreen:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="assets/logo-pg.png" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-in">
-      <a href="#/" class="logo" aria-label="Pasar Games"><img id="logoImg" alt="Pasar Games" /></a>
+  <header class="hdr">
+    <div class="wrap hdr-in">
+      <a href="#/" class="logo" aria-label="PasarGames"><img src="assets/logo-pg-white.png" alt="PasarGames" /></a>
       <nav class="nav" id="nav">
-        <a href="#/kategori/topup" data-nav="topup">Top Up</a>
-        <a href="#/kategori/voucher" data-nav="voucher">Voucher</a>
-        <a href="#/kategori/security" data-nav="security">Security</a>
-        <a href="#/mabar" data-nav="mabar">Mabar VIP<sup>BARU</sup></a>
-        <a href="#/promo" data-nav="promo">Promo</a>
-        <a href="#/berita" data-nav="berita">Berita</a>
+        <a href="#/" data-k="">Top Up</a>
+        <a href="#/voucher" data-k="voucher">Voucher</a>
+        <a href="#/security" data-k="security">Security</a>
+        <a href="#/promo" data-k="promo">Promo</a>
+        <a href="#/berita" data-k="berita">Berita</a>
       </nav>
-      <div class="top-actions" id="topActions"></div>
-      <button class="icon-btn" id="searchBtn" aria-label="Cari"><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="10.5" cy="10.5" r="7" fill="none" stroke="#fff" stroke-width="3"/><path d="M16 16l5 5" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></button>
-      <button class="icon-btn burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <div class="hdr-act" id="hdrAct"></div>
+      <button class="burger" id="burger" aria-label="Menu"></button>
     </div>
-    <div class="search-drop" id="searchDrop" hidden><input id="q" placeholder="Cari game atau voucher…" /><div id="qRes"></div></div>
   </header>
+  <div class="trust" id="trust"></div>
+  <div class="child-bar" id="childBar" hidden></div>
 
-  <div id="childBanner" class="child-banner" hidden></div>
   <main id="app"></main>
 
-  <footer class="footer">
-    <div class="footer-in">
+  <footer class="ftr">
+    <div class="wrap ftr-in">
       <div>
-        <img class="footer-logo" id="footLogo" alt="Pasar Games" />
-        <p><b>PasarGames.id</b> adalah destinasi terpercaya untuk kebutuhan Top Up dan pembelian Voucher Game dengan harga kompetitif di Indonesia. Dengan kemudahan dan keamanan sebagai prioritas utama, PasarGames menyediakan layanan Top Up untuk puluhan game online ternama di seluruh dunia. Pelanggan CBN cukup masuk sekali dengan Akun CBN untuk harga member dan benefit seluruh rumah.</p>
+        <img src="assets/logo-pg-white.png" alt="PasarGames" class="ftr-logo" />
+        <b>PT Digdaya Duta Digital</b>
+        <span>[alamat resmi]</span>
+        <span>[email dan WhatsApp resmi]</span>
       </div>
-      <div>
-        <h4>Informasi</h4>
-        <a href="#/">Tentang Kami</a><a href="#/">Syarat &amp; Ketentuan</a><a href="#/">F A Q</a><a href="#/">Kebijakan Privasi</a><a href="#/">Hubungi Kami</a>
-      </div>
-      <div>
-        <h4>Akun CBN</h4>
-        <a href="#/akun">Benefit Rumah</a><a href="#/akun/keluarga">Grup Keluarga</a><a href="#/akun/poin">Cybro Poin Rumah</a><a href="#/mabar">Mabar VIP</a>
-      </div>
+      <div><h4>Layanan</h4><a href="#/">Top Up</a><a href="#/voucher">Voucher</a><a href="#/promo">Promo</a><a href="#/cek">Cek Transaksi</a></div>
+      <div><h4>Bantuan</h4><a href="#/" data-help>Pusat Bantuan</a><a href="#/security">Security</a><a href="#/">Syarat &amp; Ketentuan</a><a href="#/">Kebijakan Privasi</a></div>
+      <div><h4>Metode pembayaran</h4><div class="paychips"><i>QRIS</i><i>GoPay</i><i>OVO</i><i>DANA</i><i>ShopeePay</i><i>LinkAja</i><i>VA</i><i>Minimarket</i></div></div>
     </div>
-    <div class="footer-copy"><span>PasarGames.ID © 2026. All Rights Reserved. · Prototipe DIG IN 2026, transaksi hanya simulasi</span></div>
+    <p class="wrap proto-note">Prototipe tim OneShot untuk DIG IN 2026. Data dan pembayaran hanya simulasi.</p>
   </footer>
 
-  <button class="fab fab-top" id="toTop" aria-label="Ke atas"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 15l7-7 7 7" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-  <button class="fab fab-chat" id="chatFab" aria-label="Bantuan"><img src="assets/icons/robot.png" alt="" /></button>
-  <section class="chat" id="chat" hidden aria-label="Asisten Pasar Games">
-    <header><img src="assets/icons/robot.png" alt="" /><div><b>Asisten Pasar Games</b><small>Balasan dalam hitungan detik</small></div><button id="chatClose" aria-label="Tutup">✕</button></header>
-    <div class="chat-body" id="chatBody"></div>
-    <div class="chat-quick" id="chatQuick"></div>
-  </section>
-
-  <div class="toast" id="toast" role="status"></div>
+  <button class="help-fab" id="helpFab"></button>
+  <section class="help" id="help" hidden></section>
+  <div class="toasts" id="toasts"></div>
   <div class="modal" id="modal" hidden><div class="modal-card" id="modalCard"></div></div>
 
+  <script src="js/icons.js"></script>
   <script src="js/data.js"></script>
   <script src="js/app.js"></script>
 </body>
